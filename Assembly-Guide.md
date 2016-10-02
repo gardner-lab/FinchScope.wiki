@@ -1,8 +1,7 @@
-Welcome to the FreedomScope wiki!
+Welcome to the FeedomScope Assembly Guide. Follow the steps below to insert the lenses and filters into the microscope housing, to construct your microscope.
 
 
 Microscope Assembly Guide:
-
 ![ScreenShot](im2.png)
 
 Note 1: Due to the softness of the printed housing compared to the lenses and filters, it is common that inserting these components scrapes solid material into the light path. Care should be taken that this debris are removed with compressed air or tweezers before sealing the microscope body.

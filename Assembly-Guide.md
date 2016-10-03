@@ -20,5 +20,11 @@ Assembly Note 2: The filters should be secured with clear, non-fluorescencnt den
 While the choice of CMOS is flexible, We prefer using the MC900A- pictured below:
 ![ScreenShot](images/1gc.jpg)
 
+We also use the mezzapede connectors to link microscopes to wireless backpacks, and to flex or test cables. Here is an image of what they look like:
+![ScreenShot](images/mezapede.png)
+
 Looking from the top down, the CMOS should be wired as follows:
 ![ScreenShot](images/CWG.png)
+
+
+Once the female connector is soldered onto the CMOS, increase the support by adding hot glue underneith the connector and the CMOS.

@@ -1,4 +1,4 @@
-### FREEDOMSCOPE MICROSCOPE ASSEMBLY GUIDE
+## FREEDOMSCOPE MICROSCOPE ASSEMBLY GUIDE
 Welcome to the FeedomScope Assembly Guide. Follow the steps below to insert the lenses and filters into the microscope housing, to construct your microscope.
 
 
@@ -29,7 +29,7 @@ Looking from the top down, the CMOS should be wired as follows:
 
 Once the female connector is soldered onto the CMOS, increase the support by adding hot glue underneath the connector and the CMOS.
 
-the left outer-most pin is reserved for a secondary component control, like a second LED ( for multi-channel imaging), accelerometer, pressure sensor, or other custom component. 
+the left outer-most pin is reserved for a secondary component control, like a second LED ( for multi-channel imaging), accelerometer, pressure sensor, or other custom component.
 
 ### TEST CABLES
 

@@ -1,0 +1,35 @@
+
+## VIDEO CAPTURE APP USER GUIDE
+
+The Video Capture app was created by  [Nathan Perkins](https://github.com/nathanntg)
+
+
+Welcome to to VC.app guide. Below you'll find a walk through of how the Video Capture app works. This software is designed and maintained for the latest macOSX.
+
+
+On the left of the acquisition screen, you will find a field for the entry of a title for your capture session. It's wise to put the animal name here- you are able to save the session with all the parameters you set, for subsequent imaging sessions
+
+![ScreenShot](images/software/FS01.jpg)
+
+The following three fields are drop-down:
+```
+Video: The video Acquisition device
+
+Audio: The analog Acquisition device
+
+Arduino: The related microprocessor ( I/O and LED control )
+```
+There is a slider for LED control.
+
+
+Tp Access preferences, navigate to Video Capture-> Preferences
+
+![ScreenShot](images/software/FS07.png)
+![ScreenShot](images/software/FS06.png)
+![ScreenShot](images/software/FS05.png)
+![ScreenShot](images/software/FS04.png)
+
+Near Real Time Analysis and Feedback:
+![ScreenShot](images/software/FS02.jpg)
+
+![ScreenShot](images/software/FS03.png)

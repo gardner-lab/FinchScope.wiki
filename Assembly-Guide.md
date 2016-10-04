@@ -1,6 +1,9 @@
 ## FREEDOMSCOPE MICROSCOPE ASSEMBLY GUIDE
 Welcome to the FeedomScope Assembly Guide. Follow the steps below to insert the lenses and filters into the microscope housing, to construct your microscope.
 
+  Before you start, make sure you have everything on the [Parts List](https://docs.google.com/a/bu.edu/spreadsheets/d/1X6249HvX6Zhh-KnQvc4uEf_1f7gnXYBuc04Sh4Ooo6Y/edit?usp=sharing) and have printed out the all the necessary [3D Printed Parts](https://github.com/WALIII/FreedomScope/tree/master/FinchScope/DesignFiles/FinchScope)
+
+
 
 Microscope Assembly Guide:
 ![ScreenShot](images/im02.png)
@@ -37,8 +40,7 @@ Test Cables link the DAQ Box to the Microscope. In principle, these can be used 
 
 ![ScreenShot](images/im05.png)
 
- In songbirds, we use small custom flex cables from the active commutators. A guide to active commutators, and the flex cables can be found here: LINK
-
+ In songbirds, we use small [custom flex cables](https://github.com/WALIII/FreedomScope/tree/master/FinchScope/FlexCables)  from the active commutators. [Active Commutators](https://docs.google.com/a/bu.edu/spreadsheets/d/1X6249HvX6Zhh-KnQvc4uEf_1f7gnXYBuc04Sh4Ooo6Y/edit?usp=sharing) 
 
 
 ### WIRELESS CMOS WIRING
@@ -46,6 +48,6 @@ Test Cables link the DAQ Box to the Microscope. In principle, these can be used 
 
 Wireless functionality is designed to be an add-on to the microscope- so there should nothing needs to be changed on the microscope itself, and scopes can be used interchangeably with test cables, commutators, of wireless add-ons.
 
-The Wireless Adaptor is simple, and consists of a IR sensor, wireless transmitter, and battery. The choice of Battery and transmitter are flexible, but we have listed our preferred designs in the PARTS LIST
+The Wireless Adaptor is simple, and consists of a IR sensor, wireless transmitter, and battery. The choice of Battery and transmitter are flexible, but we have listed our preferred designs in the [Parts List](https://docs.google.com/a/bu.edu/spreadsheets/d/1X6249HvX6Zhh-KnQvc4uEf_1f7gnXYBuc04Sh4Ooo6Y/edit?usp=sharing)
 
 ![ScreenShot](images/im04.png)

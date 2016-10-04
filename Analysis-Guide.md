@@ -119,6 +119,38 @@ figure(); plot(roi_ave.analogIO_time{1},roi_ave.analogIO_dat{1}); % Analog sync'
 
 ==========================================================
 
-## OPTIONAL CODE
+## SONGBIRD SPECIFIC PIPELINE
 
-... TBD, Songbird specific scripts are in progress.
+This documents the Songbird-specific components of the pipeline. Musch of this code was shamelessly stolen or borrowed from [Jeff Markowitz](https://github.com/jmarkow)
+
+ After data has been parsed from the .mov files into matlab-readable .m files, enter the mat directory and run:
+
+```
+>> FS_TemplateMatch
+```
+
+...If this is the first time you have run this command, you will be asked to pick a .mat file that contains a song, to pick a template.
+
+![ScreenShot](images/FS_TM.png)
+
+
+Pick the file you want. You will be able to navigate the audio of this file, and pick a song that you want to cluster data to:
+
+![ScreenShot](images/L_song.gif)
+
+ Data will be extracted from all files in the directory, producing song-aligned chunks. By default, the code will cut a 250ms pad at the beginning, and a 750ms pad at the end of song.
+
+![ScreenShot](images/S01.gif)
+![ScreenShot](images/S02.gif)
+![ScreenShot](images/S03.gif)
+![ScreenShot](images/S04.gif)
+![ScreenShot](images/S05.gif)
+![ScreenShot](images/S06.gif)
+
+
+ Now, you can navigate to:
+```
+ extraction-> mov
+```
+
+...and run all the above-mentioned analysis and make/plot Plot ROIs, background subtracted videos, and MAX/STD/AVG projections.

@@ -22,7 +22,7 @@ Arduino: The related microprocessor ( I/O and LED control )
 There is a slider for LED control.
 
 
-Tp Access preferences, navigate to Video Capture-> Preferences
+To Access preferences, navigate to Video Capture-> Preferences
 
 ![ScreenShot](images/software/FS07.png)
 ![ScreenShot](images/software/FS06.png)

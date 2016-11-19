@@ -25,8 +25,11 @@ There is a slider for LED control.
 To Access preferences, navigate to Video Capture-> Preferences
 
 ![ScreenShot](images/software/FS07.png)
+#### MICRO-CONTROLLER PREFERENCES
 ![ScreenShot](images/software/FS06.png)
+#### TRIGGERING PREFERENCES
 ![ScreenShot](images/software/FS05.png)
+#### CAPTURE PREFERENCES
 ![ScreenShot](images/software/FS04.png)
 
 Near Real Time Analysis and Feedback:

@@ -9,7 +9,7 @@ Welcome to to VC.app guide. Below you'll find a walk through of how the Video Ca
 
 On the left of the acquisition screen, you will find a field for the entry of a title for your capture session. It's wise to put the animal name here- you are able to save the session with all the parameters you set, for subsequent imaging sessions
 
-![ScreenShot](images/software/FS01.jpg)
+![ScreenShot](images/software/FS01.png)
 
 The following three fields are drop-down:
 ```

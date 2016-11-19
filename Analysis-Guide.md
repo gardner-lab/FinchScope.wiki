@@ -146,7 +146,7 @@ Pick the file you want. You will be able to navigate the audio of this file, and
 ![ScreenShot](images/S04.gif)
 ![ScreenShot](images/S05.gif)
 ![ScreenShot](images/S06.gif)
-µ
+
 
  Now, you can navigate to:
 ```
@@ -154,3 +154,30 @@ Pick the file you want. You will be able to navigate the audio of this file, and
 ```
 
 ...and run all the above-mentioned analysis and make/plot Plot ROIs, background subtracted videos, and MAX/STD/AVG projections.
+
+Also, there is a field for motif number extracted- in the .mat files in the.mov directory. You can parse these into separate directories ( first, middle, last, and only) by running:
+
+```
+FS_SortMotif
+```
+
+Of course, the actual motif number is still stored in the metadata for the mat file. ( in case you care about further segmentation, like middle, second motifs)
+
+
+### Averaging Videos.
+
+Its often nice to average videos together to get a sense of consistent structure- to smooth and average video together, you can pass:
+
+```
+MOV = FS_MakeAvgMov;
+```
+
+..This will make a single 3D time-series for all the song aligned data in your directory. With this, you can make things like pixel mass images:
+
+```
+FS_plot_allpix(MOV(:,:,1:end)); % from first to last frame
+
+```
+which will make an image that looks like this:
+
+![ScreenShot](images/All_pix.jpg)

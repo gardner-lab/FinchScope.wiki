@@ -31,8 +31,9 @@ To Access preferences, navigate to Video Capture-> Preferences
 ![ScreenShot](images/software/FS05.png)
 #### CAPTURE PREFERENCES
 ![ScreenShot](images/software/FS04.png)
-
-Near Real Time Analysis and Feedback:
-![ScreenShot](images/software/FS02.jpg)
-
+#### FEEDBACK PREFERENCES
 ![ScreenShot](images/software/FS03.png)
+
+
+#### Near Real Time Analysis and Feedback:
+![ScreenShot](images/software/FS02.jpg)

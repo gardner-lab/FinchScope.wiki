@@ -1,11 +1,8 @@
+The [Video Capture app](https://github.com/gardner-lab/video-capture) was created by  [Nathan Perkins](https://github.com/nathanntg)
 
-## VIDEO CAPTURE APP USER GUIDE
+Welcome to to VC.app guide. Below you'll find a walk through of how the Video Capture app works. This software is designed and maintained for the latest macOS.
 
-The Video Capture app was created by  [Nathan Perkins](https://github.com/nathanntg)
-
-
-Welcome to to VC.app guide. Below you'll find a walk through of how the Video Capture app works. This software is designed and maintained for the latest macOSX.
-
+You can download the latest release from the [video-capture](https://github.com/gardner-lab/video-capture) repository, under the release tab.
 
 On the left of the acquisition screen, you will find a field for the entry of a title for your capture session. It's wise to put the animal name here- you are able to save the session with all the parameters you set, for subsequent imaging sessions
 

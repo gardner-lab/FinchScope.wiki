@@ -121,7 +121,7 @@ figure(); plot(roi_ave.analogIO_time{1},roi_ave.analogIO_dat{1}); % Analog sync'
 
 ## SONGBIRD SPECIFIC PIPELINE
 
-This documents the Songbird-specific components of the pipeline. Musch of this code was shamelessly stolen or borrowed from [Jeff Markowitz](https://github.com/jmarkow)
+This documents the Songbird-specific components of the pipeline. Much of this code was shamelessly stolen or borrowed from [Jeff Markowitz](https://github.com/jmarkow)
 
  After data has been parsed from the .mov files into matlab-readable .m files, enter the mat directory and run:
 
